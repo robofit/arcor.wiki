@@ -16,3 +16,4 @@ Line from _/etc/export_:
 ```artable:/home/dev /home/dev nfs sync,sec=sys,noatime,rw,exec,rsize=8192,wsize=8192,timeo=14,intr,fsc 0 0```
 
 - It is sufficient to compile code once - at any machine.
+- _cachefilesd_ has to be installed and enabled (change _RUN=no_ to _RUN=yes_ in _/etc/default/cachefilesd_ and restart the service) on all clients
